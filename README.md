@@ -3,7 +3,7 @@
 ## Introduction
 This Github repository contains both our midterm and final code, outputs, and figures. Additionally, this README file contains our process for narrowing down our topic, choosing our dataset, and information about the repository contents as well as how to run both of the Jupyter Notebooks we created. 
 ## Team Members
-Anoop Brar, Ella Marie Watson, Noah Willfong, Aashir Ali
+Anoop Brar, Ella Watson, Noah Willfong, Aashir Ali
 ## Candidate Project 1
 ## Biomedical Problem
 Wearable Sensors for Seizure Detection
